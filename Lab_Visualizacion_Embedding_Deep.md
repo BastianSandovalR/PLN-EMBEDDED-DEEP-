@@ -13,7 +13,7 @@ import pandas as pd
 
 
 ```python
-df=pd.read_csv("c:/Users/basti/OneDrive/Escritorio/csv_estudio_datascience/twitter_training.csv")
+df=pd.read_csv("twitter_training.csv")
 df_copia=df.copy()
 #Renombrar las columas
 df_copia=df_copia.rename(columns={"2401":"Tweet_Id","Borderlands":"Entity","Positive":"Sentiment","im getting on borderlands and i will murder you all ,":"Text"})
